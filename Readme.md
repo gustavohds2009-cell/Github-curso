@@ -7,3 +7,5 @@ função git add
 after do commit
 
 git log
+
+visualizando o diff
