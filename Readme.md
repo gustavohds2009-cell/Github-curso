@@ -9,3 +9,5 @@ after do commit
 git log
 
 visualizando o diff
+
+repositorio remoto
